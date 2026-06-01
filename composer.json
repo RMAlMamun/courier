@@ -1,9 +1,9 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "courierswift/service-provider",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "Courier service provider application with Laravel, MySQL, Docker, and CI/CD.",
+    "keywords": ["laravel", "courier", "shipment", "ci-cd"],
     "license": "MIT",
     "require": {
         "php": "^8.2",
